@@ -11,6 +11,7 @@ function doIt() {
 		--exclude "bootstrap.sh" \
 		--exclude "brew.sh" \
 		--exclude "init/" \
+		--exclude "vscode/" \
 		--exclude ".memory/" \
 		--exclude "README.md" \
 		--exclude "LICENSE-MIT.txt" \

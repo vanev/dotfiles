@@ -15,6 +15,16 @@ Then, after installing [Homebrew](https://brew.sh/):
 ./.macos    # set sensible macOS defaults (optional, requires a restart to fully apply)
 ```
 
+### VS Code
+
+`vscode/` holds my VS Code settings, keybindings and extension list. To set up VS Code on a new machine, run:
+
+```bash
+./vscode/install.sh
+```
+
+The script installs any missing extensions and copies `settings.json` and `keybindings.json` into VS Code’s user folder. It backs up existing files first, because local-only settings (such as access tokens) aren’t tracked here. After changing settings in VS Code, copy them back into `vscode/` without those local-only keys, and add any new extension to `vscode/extensions.txt`.
+
 To pull down changes later, `cd` back into the repo and re-run `source bootstrap.sh` (or `set -- -f; source bootstrap.sh` to skip the overwrite confirmation prompt).
 
 ### Local overrides

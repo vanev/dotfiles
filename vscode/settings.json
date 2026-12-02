@@ -1,0 +1,78 @@
+{
+  "workbench.colorTheme": "Navy and Ivory",
+  "editor.fontSize": 20,
+  "editor.fontFamily": "Fira Code",
+  "editor.cursorStyle": "line",
+  "editor.fontLigatures": true,
+  "files.autoSave": "onWindowChange",
+  "editor.cursorBlinking": "phase",
+  "editor.formatOnSave": true,
+  "editor.minimap.renderCharacters": false,
+  "vim.useSystemClipboard": true,
+  "gitlens.currentLine.enabled": false,
+  "gitlens.codeLens.recentChange.enabled": false,
+  "gitlens.codeLens.authors.enabled": false,
+  "editor.lineNumbers": "on",
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "json.schemas": [
+    {
+      "fileMatch": ["cypress.json"],
+      "url": "https://on.cypress.io/cypress.schema.json",
+    },
+  ],
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "prettier.trailingComma": "all",
+  "workbench.startupEditor": "newUntitledFile",
+  "prettier.arrowParens": "always",
+  "elmLS.elmPath": "/usr/local/bin/elm",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "color-highlight.markerType": "dot-after",
+  "color-highlight.markRuler": false,
+  "purescript.addSpagoSources": true,
+  "purescript.packagePath": ".spago",
+  "purescript.addNpmPath": true,
+  "purescript.buildCommand": "spago build --purs-args --json-errors",
+  "editor.tabSize": 2,
+  "files.insertFinalNewline": true,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "liveshare.authenticationProvider": "GitHub",
+  "javascript.validate.enable": false,
+  "purescript.editorMode": true,
+  "terminal.integrated.tabs.enabled": true,
+  "editor.wordSeparators": "/\\()\"':,.;<>~!@#$%^&*|+=[]{}`?-",
+  "[solidity]": {
+    "editor.defaultFormatter": "JuanBlanco.solidity",
+  },
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "editor.bracketPairColorization.enabled": false,
+  "npm.keybindingsChangedWarningShown": true,
+  "zenMode.fullScreen": false,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "workbench.editor.empty.hint": "hidden",
+  "[xml]": {
+    "editor.defaultFormatter": "redhat.vscode-xml",
+  },
+  "[svg]": {
+    "editor.defaultFormatter": "jock.svg",
+  },
+  "update.showReleaseNotes": false,
+  "claudeCode.preferredLocation": "panel",
+  "editor.accessibilitySupport": "off",
+}

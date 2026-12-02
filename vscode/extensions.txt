@@ -1,0 +1,11 @@
+alefragnani.project-manager
+anthropic.claude-code
+arcticicestudio.nord-visual-studio-code
+eamodio.gitlens
+esbenp.prettier-vscode
+evan-siegel.navy-and-ivory
+ms-vsliveshare.vsliveshare
+naumovs.color-highlight
+sleistner.vscode-fileutils
+vscodevim.vim
+wayou.vscode-todo-highlight
